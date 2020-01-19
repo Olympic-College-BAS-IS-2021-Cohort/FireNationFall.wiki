@@ -1,7 +1,9 @@
 **Overall Goals/Features**
 Creating a database-driven website as a group that features our group's portfolio.
 
-**Server - **
+**Server - (Kyle)**
+
+**Security - (Kyle)**
 
 **Software - **
 
@@ -9,4 +11,4 @@ Creating a database-driven website as a group that features our group's portfoli
 
 **Content Management - **
 
-**Additional Requirements**
+**Additional Requirements (Determined collaboratively by the group)**
