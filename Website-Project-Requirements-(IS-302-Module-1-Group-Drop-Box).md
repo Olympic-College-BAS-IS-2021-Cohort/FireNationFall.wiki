@@ -5,10 +5,10 @@ Creating a database-driven website as a group that features our group's portfoli
 
 **Security - (Kyle)**
 
-**Software -**
+**Server-Side Language -**
 
-**Support -**
+**Client Side Language**
 
-**Content Management -**
+**Content Management/Database -**
 
 **Additional Requirements (Determined collaboratively by the group)**
