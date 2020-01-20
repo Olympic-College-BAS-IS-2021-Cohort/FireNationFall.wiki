@@ -8,8 +8,11 @@ Our group has determined that we will use Olympic College's server hardware to p
 ***
 
 **Server-Side (Tai)**
+
 We will use Node as the runtime environment to run our server and Express framework to build our web server. Apache can proxy the request to our Node application. This may have implications, but we will explore this and discuss the pros and cons. Since we are not using PHP, we can leverage other libraries to render dynamic pages on the server-side such as EJS and Pug. However, we will discuss whether we will use server-side rendering (SSR) or client-side rendering (CSR).
+
 **Client-Side (Tai)**
+
 On the client-side, we will use Javascript. We may utilize jQuery if we decide on SSR. If we decide on CSR, we may utilize React.
 
 **Content Management/Database - (John)**
