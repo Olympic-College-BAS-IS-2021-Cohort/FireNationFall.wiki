@@ -16,13 +16,18 @@ We will use Node as the runtime environment to run our server and Express framew
 On the client-side, we will use Javascript. We may utilize jQuery if we decide on SSR. If we decide on CSR, we may utilize React.
 
 **Content Management/Database - (John)**
+For our CMS we will use WordPress. WordPress is not only easy to learn, but also highly flexible towards beginners and experienced users alike. The public plugin repository has an estimated 40,000+ free plugins available for download, while the public WordPress theme database has over 2,100+ styles to choose from.
+
+Since WordPress is one of the most popular free CMS sites, they provide robust services that include redundancy, 99.9% uptime, backups, security, and more. WP even provides extra plugins to track uptime and enhance the security of your site by forcing complex passwords, verifying code integrity as you make changes, site hardening, etc. The website https://www.wpbeginner.com/ is a great place to begin and gain a lot of knowledge on how to build a great WP website and ensure that it is secure, easy to navigate, crash resistant, and work on multiple browsers.
+
+Since we are learning SQL and we have access to SQL Server 2019 Developer via the Azure for Education website, it only make sense that we would use SQL as our database. There are quite a few websites out there to help us learn SQL and create a database, including https://www.codecademy.com/learn/learn-sql https://www.khanacademy.org/computing/computer-programming/sql and https://www.w3schools.com/sql/ 
 
 **Additional Requirements (Determined collaboratively by the group)**
 * Ability for Cohort Members to manage data from web interface
 * Easy to navigate design
 * Cohort Contact information/links to our individual sites
 * 99% Uptime
-* Able to handle an expected amount of traffic to our site without delay's or crashing.
+* Able to handle an expected amount of traffic to our site without delays or crashing.
 * Crash resistant
   * If a crash does occur our site must be able to recover quickly to restore service.
 * Securely storing user information (passwords/usernames)
