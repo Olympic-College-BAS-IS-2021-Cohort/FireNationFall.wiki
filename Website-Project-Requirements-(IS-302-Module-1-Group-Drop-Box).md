@@ -17,9 +17,11 @@ Our group has determined that we will use Olympic College's server hardware to p
 * Cohort Contact information/links to our individual sites
 * 99% Uptime
 * Able to handle an expected amount of traffic to our site without delay's or crashing.
+* Crash resistant
+  * If a crash does occur our site must be able to recover quickly to restore service.
 * Securely storing user information (passwords/usernames)
   * Hashing passwords
   * Hashing Usernames
 * Site and database secured from basic website attacks and exploits
 * Compatibility with different web browsers (Chrome, IE, Edge, Firefox)
-  * Compatible with mobile browsers as well 
+  * Compatible with mobile browsers
