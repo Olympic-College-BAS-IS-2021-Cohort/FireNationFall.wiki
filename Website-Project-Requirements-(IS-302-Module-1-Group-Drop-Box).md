@@ -1,14 +1,25 @@
 **Overall Goals/Features**
 Creating a database-driven website as a group that features our group's portfolio.
 
-**Server - (Kyle)**
+**Web Hosting-Olympic College CIS Server Using Apache(Kyle)**
 
-**Security - (Kyle)**
+Our group has determined that we will use Olympic College's server hardware to publish our website to the internet. This decision was made due to the timetable we must complete our project on and a delay caused by learning how to utilize Amazon Web Services could cause our project to fail. Our server will be running Apache on a Ubuntu Server virtual machine that is provided by Olympic College. Using both the free resources and a free web server(Apache) we will be able to avoid fees to maintain our group portfolio site. With our group's experience with Apache last quarter we know it will provide reliable hosting with minimal effort needed to complete the setup while also allowing our group's familiarity with the software to aid in troubleshooting as the entire cohort can work jointly to solve issues that might arise.
 
-**Server-Side Language -**
+**Server-Side Language - (Tai)**
 
-**Client Side Language**
+**Client Side Language - (Tai)**
 
-**Content Management/Database -**
+**Content Management/Database - (John)**
 
 **Additional Requirements (Determined collaboratively by the group)**
+* Ability for Cohort Members to manage data from web interface
+* Easy to navigate design
+* Cohort Contact information/links to our individual sites
+* 99% Uptime
+* Able to handle an expected amount of traffic to our site without delay's or crashing.
+* Securely storing user information (passwords/usernames)
+  * Hashing passwords
+  * Hashing Usernames
+* Site and database secured from basic website attacks and exploits
+* Compatibility with different web browsers (Chrome, IE, Edge, Firefox)
+  * Compatible with mobile browsers as well 
