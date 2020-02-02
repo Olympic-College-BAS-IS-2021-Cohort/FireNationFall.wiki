@@ -1,11 +1,11 @@
 # Portfolio Website Design Specifications
 ## **Overview of Website Design**
-Being a portfolio website means that the look, function, and layout of everything on the site needs to be professional as well as appealing to look at because the website it self as well as the content of the site is being presented to interested parties (future employers, current employers considering a promotion, etc). The design choices and how the website is functions to meet these needs will vary from group to group as members of the 2022 cohort of Olympic College's Bachelor of Applied Science Information Systems will each determine the best way to represent their skills, knowledge, and abilities using the Portfolio website. Each member will also have an individual section of the website that will allow them to show off their own personal skills to interested parties rather than displaying what can be accomplished as a group.
+Being a portfolio website means that the look, function, and layout of everything on the site needs to be professional as well as appealing to look at because the website itself as well as the content of the site is being presented to interested parties (future employers, current employers considering a promotion, etc). The design choices and how the website is functions to meet these needs will vary from group to group as members of the 2022 cohort of Olympic College's Bachelor of Applied Science Information Systems will each determine the best way to represent their skills, knowledge, and abilities using the Portfolio website. Each member will also have an individual section of the website that will allow them to show off their own personal skills to interested parties rather than displaying what can be accomplished as a group.
 
 ***
 
 ## **Website Flow and Wireframe Diagrams**
-Upon entering our site any visitors will be place onto the home page of our portfolio website were those visiting the site will be able to see a simple overview of what the site is and what work is being represented by the site itself. At the top of the page will be a navigation pane that will allow you to navigate the main pages of our site: Homepage, Portfolios, FAQ Section, and a Blog created and managed by the team members of the site. Also on the navigation bar is a search field that will allow users to search for specific keywords anywhere in the site, this would allow interested parties to look for specific keywords relating to their interests on the site. Primarily this could be used by an employer to see if the site contains keywords relating to specific skills and technologies. For our site we have chosen to obscure the login feature for members by removing it from the navigation bar and instead supplying a specific link to administrators where they can access the login page. This URL will also be named something non-standard to prevent the risk of users guessing the link address (ie /Login or /SignIn). Contact information for each member of the site will be available through the Portfolios on each team member.
+Upon entering our site any visitors will be placed onto the home page of our portfolio website where those visiting the site will be able to see a simple overview of what the site is and what work is being represented by the site itself. At the top of the page will be a navigation pane that will allow you to navigate the main pages of our site: Homepage, Portfolios, FAQ Section, and a Blog created and managed by the team members of the site. Also on the navigation bar is a search field that will allow users to search for specific keywords anywhere in the site, this would allow interested parties to look for specific keywords relating to their interests on the site. Primarily this could be used by an employer to see if the site contains keywords relating to specific skills and technologies. For our site, we have chosen to obscure the login feature for members by removing it from the navigation bar and instead of supplying a specific link to administrators where they can access the login page. This URL will also be named something non-standard to prevent the risk of users guessing the link address (ie /Login or /SignIn). Contact information for each member of the site will be available through the Portfolios on each team member.
 ### **Wireframes:**
 ![](https://github.com/Olympic-College-BAS-IS-2021-Cohort/FireNationFall/blob/master/misc/1Home.png)
 ![](https://github.com/Olympic-College-BAS-IS-2021-Cohort/FireNationFall/blob/master/misc/2Portfolios.png)
@@ -15,9 +15,19 @@ Upon entering our site any visitors will be place onto the home page of our port
 
 ## **Client-Side Design Considerations**
 ### **Compatibility**
-With the many devices and different browsers people use to access the internet we will ensure that compatibility with these devices is a key design element to ensure our website is properly displayed to any visitor to our site. **Tia please fill in the specifics of how our compatibility is being implemented**
+With the many devices and different browsers people use to access the internet we will ensure that compatibility with these devices is a key design element to ensure our website is properly displayed to any visitor to our site.
+Our website is designed with mobile-first approach. All contents will be able to display appropriately on all screen sizes.
+To use the latest language features of Javascript (adheres to ECMAScript standard), we will use Babel to transpile all ES6 (and beyond) Javascript code to its ES5 version's equivalents. This will enable support for browsers and their versions while still using the latest syntax. Most modern browsers have built-in support for ES6 syntax, but older ones and some versions of mobile browsers still use ES5.
+To enable support for CSS properties that require vendor prefix (e.g.: -webkit-[property]), we utilize Autoprefixer to parse CSS and add the required prefix automatically.
+
+In summary, our website will have the following compatibility supports:
+* Mobile-ready.
+* ES5.
+* Vendor prefix.
+
 ### **Security**
 As Information Technology professionals security is a key element of our knowledge and as such the site will be secured using a variety of methods to secure the site both on the client and server side:
+* Escaped input/output.
 * Input size restrictions
 * Form field validation (remove escape characters on client input to reduce/prevent injection attacks)
 * Secured login to edit site content
@@ -53,6 +63,11 @@ Apache server is being used as a reverse proxy server and firewall to secure and
 To help ensure network security the site will use:
 * HTTPS to provide encryption for traffic sent between the client and server
 ### **Server-side Code Security**
+To ensure our server-side security we will:
+* Filter and sanitize inputs to prevent XSS.
+* Use parameterized queries or prepared statements to prevent SQL injection.
+* Add CSRF tokens to send to clients and validate on the server to prevent CSRF attacks.
+* Limit login attempts to prevent brute-force authorization attacks.
 ### **Uploaded File Storage**
-All data used in the site either uploaded or edited by Administrators using the web interface to update the content of the site will be stored securely in our database.
+All data used in the site either uploaded or edited by Administrators using the web interface to update the content of the site will be stored securely in a file server instead of the database. This reduces the need to encode and decode to store and query our files.
 ***
