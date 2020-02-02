@@ -16,8 +16,11 @@ Upon entering our site any visitors will be placed onto the home page of our por
 ## **Client-Side Design Considerations**
 ### **Compatibility**
 With the many devices and different browsers people use to access the internet we will ensure that compatibility with these devices is a key design element to ensure our website is properly displayed to any visitor to our site.
+
 Our website is designed with mobile-first approach. All contents will be able to display appropriately on all screen sizes.
+
 To use the latest language features of Javascript (adheres to ECMAScript standard), we will use Babel to transpile all ES6 (and beyond) Javascript code to its ES5 version's equivalents. This will enable support for browsers and their versions while still using the latest syntax. Most modern browsers have built-in support for ES6 syntax, but older ones and some versions of mobile browsers still use ES5.
+
 To enable support for CSS properties that require vendor prefix (e.g.: -webkit-[property]), we utilize Autoprefixer to parse CSS and add the required prefix automatically.
 
 In summary, our website will have the following compatibility supports:
