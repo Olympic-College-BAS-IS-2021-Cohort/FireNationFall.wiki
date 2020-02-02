@@ -15,18 +15,44 @@ Upon entering our site any visitors will be place onto the home page of our port
 
 ## **Client-Side Design Considerations**
 ### **Compatibility**
-
+With the many devices and different browsers people use to access the internet we will ensure that compatibility with these devices is a key design element to ensure our website is properly displayed to any visitor to our site. **Tia please fill in the specifics of how our compatibility is being implemented**
 ### **Security**
-
+As Information Technology professionals security is a key element of our knowledge and as such the site will be secured using a variety of methods to secure the site both on the client and server side:
+* Input size restrictions
+* Form field validation (remove escape characters on client input to reduce/prevent injection attacks)
+* Secured login to edit site content
+* Obscured Login page to prevent the risk of attackers being able to use rainbow table or brute force attacks to gain access to the site.
+* Keep sensitive or revealing information regarding security from being placed in comments of HTML Code
 ### **Usability and Accessibility**
-
+**John Please fill in this section**
 
 ***
 ## **Server-Side Design Considerations**
 ### **Server and Hosting**
+The portfolio website will be hosted on Olympic College's servers meaning we will need to gain access to a Linux virtual machine from the College IT department. On this Linux VM we will install the required software to host and secure our website which includes Apache2 Web Server, MySQL, and Node/React. Using a recent version of Ubuntu Server we will ensure that the version meets compatibility with all required software before ensuring that software functions together. Once all programs are installed as well as tested for compatibility we will begin with our implementation and configuration.
+
+By using Olympic College's server infrastructure we will be able to focus on the software as the hardware is being managed, maintained, and replaced by the College IT department. While this lack of accountability means our server is not reliant upon us to maintain we will still maintain a Virtual Machine of our own that we can use for redundancy as well as a second Virtual Machine to test any updates or changes so that our live site is not impacted by software changes.
 ### **Server Security**
+Apache server is being used as a reverse proxy server and firewall to secure and control traffic before it is handed off to Node. To secure Apache we will use the following methods:
+* Hide Apache Version and OS Identity during Error messages
+* Disable Directory Listing
+* Regularly apply updates and patches to ensure security issues are fixed
+* Disable all non-essential modules
+* Run Apache as separate non-privileged account
+* Restrict Access to directories that contain non-public information
+* Install additional security modules such as "Mod_Security" and "Mod_Evasive" to further secure Apache
+* Reduce risk of Denial of Service attacks by limiting request size in Apache Config files.
+* Further secure from DDoS attacks by changing configurations for:
+  * Timeout
+  * MaxClients
+  * KeepAliveTimeout
+  * LimitRequestFields
+  * LimitRequestFieldSize
+* Enable Apache logging to get detail logs of all interactions with Apache server.
 ### **Network Security**
+To help ensure network security the site will use:
+* HTTPS to provide encryption for traffic sent between the client and server
 ### **Server-side Code Security**
 ### **Uploaded File Storage**
-
+All data used in the site either uploaded or edited by Administrators using the web interface to update the content of the site will be stored securely in our database.
 ***
