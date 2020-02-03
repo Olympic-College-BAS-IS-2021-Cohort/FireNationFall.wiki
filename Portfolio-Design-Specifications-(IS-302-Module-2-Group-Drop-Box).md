@@ -1,4 +1,5 @@
 # Portfolio Website Design Specifications
+
 ## **Overview of Website Design**
 Being a portfolio website means that the look, function, and layout of everything on the site needs to be professional as well as appealing to look at because the website itself as well as the content of the site is being presented to interested parties (future employers, current employers considering a promotion, etc). The design choices and how the website is functions to meet these needs will vary from group to group as members of the 2022 cohort of Olympic College's Bachelor of Applied Science Information Systems will each determine the best way to represent their skills, knowledge, and abilities using the Portfolio website. Each member will also have an individual section of the website that will allow them to show off their own personal skills to interested parties rather than displaying what can be accomplished as a group.
 
@@ -41,6 +42,24 @@ As Information Technology professionals security is a key element of our knowled
 
 ***
 ## **Server-Side Design Considerations**
+
+### **Database Structure**
+**Tables**
+
+**Users** (Usernames/Passwords):
+* Username
+* Password
+* RealName
+* Email
+* PersonalWebsite
+
+**Articles**(Individual Pages, FAQ page, other pages as needed):
+* Title
+* Author/User (a foreign key, to link to a specific User)
+* DateUpdated
+* Body/Content
+* ShortDescription(pending)
+
 ### **Server and Hosting**
 The portfolio website will be hosted on Olympic College's servers meaning we will need to gain access to a Linux virtual machine from the College IT department. On this Linux VM we will install the required software to host and secure our website which includes Apache2 Web Server, MySQL, and Node/React. Using a recent version of Ubuntu Server we will ensure that the version meets compatibility with all required software before ensuring that software functions together. Once all programs are installed as well as tested for compatibility we will begin with our implementation and configuration.
 
