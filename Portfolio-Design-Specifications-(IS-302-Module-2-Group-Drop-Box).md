@@ -37,8 +37,37 @@ As Information Technology professionals security is a key element of our knowled
 * Secured login to edit site content
 * Obscured Login page to prevent the risk of attackers being able to use rainbow table or brute force attacks to gain access to the site.
 * Keep sensitive or revealing information regarding security from being placed in comments of HTML Code
+
 ### **Usability and Accessibility**
-**John Please fill in this section**
+We will strive to ensure that our website is as usable and accessible as possible. We will follow guidelines under ISO 9241-11 to ensure we meet usability and accessibility standards to the best of our abilities. We will use the MEELS criteria (Memorability, Efficiency, Errors, Learnability, and Satisfaction) for usability and the Revised 508 standards for Accessibility. 
+
+[usability.gov](https://www.usability.gov/) is a great place to get guidelines, templates, methods and more on usability. It provides guidance for content strategy, project management, visual design, and basics of user experience.
+
+There are quite a few websites available to test accessibility:
+* [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
+* [GSA Government-wide IT Accessibility Program](https://www.section508.gov/test)
+* [Web Accessibility by LEVEL access](https://www.webaccessibility.com/)
+-->Note that Web Accessibility by LEVEL access has the ability to embed best practices into your website software development lifecycle via JavaScript and will continuously check your website against accessibility standards<--
+
+INCLUSION is quickly becoming a common standard to include in websites on top of usability and accessibility.
+* **Inclusion**: is about diversity, and ensuring involvement of everyone to the greatest extent possible. In some regions this is also referred to as universal design and design for all. It addresses a broad range of issues including:
+  * accessibility for people with disabilities;
+  * access to and quality of hardware, software, and Internet connectivity;
+  * computer literacy and skills;
+  * economic situation;
+  * education;
+  * geographic location;
+  * culture;
+  * age, including older and younger people;
+  * and language.
+
+[Inclusive Design: Making Websites Accessible to Everyone](https://medium.com/nyc-design/inclusive-design-making-websites-accessible-to-everyone-e358a6d9b8b7) is a great place to learn more about making your website inclusive friendly.
+
+Finally, here is a list of 8 websites that can make adding usability, accessibility, and inclusiveness more interesting and relatable to the developer: [8 Accessibility Testing Tools to Make Your Website More Accessible](https://themeisle.com/blog/accessibility-testing-tools/)
+* One of the sites simultates browsing with a disability, so you can see how your website performs under a different lense.
+* Another one ensures that your color palette is visually appealing, even for those with visual impairments.
+* Yet another tests how your website functions on screen readers.
+
 
 ***
 ## **Server-Side Design Considerations**
